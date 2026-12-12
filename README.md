@@ -1,16 +1,15 @@
-## Hi there 👋
+# HafizSufiyan786
 
-<!--
-**HafizSufiyan786/HafizSufiyan786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Working through hands-on Linux labs, with each lab documented step by step.
 
-Here are some ideas to get you started:
+## Linux Deep Dive
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My lab repository: [Linux-Deep-dive](https://github.com/HafizSufiyan786/Linux-Deep-dive)
+
+Topics covered so far:
+
+- Basic Linux commands (`ls`, `cd`, `pwd`, `mkdir`, `rmdir`, `rm`, `touch`, `cp`, `mv`)
+- Linux file systems (ext4, XFS, Btrfs) and inspecting them with `lsblk`, `df` and `mount`
+- File management with `find` and `tar`
+- Text processing with `grep`, `awk` and `sed`, including a log-parsing script
+- Bash scripts for file creation, file system monitoring and backups
